@@ -256,11 +256,11 @@ const CORE = [
     lang: 'es',
     file: 'psicologo-ansiedad-barcelona.html',
     alt: { en: 'anxiety-therapy-in-english.html' },
-    title: 'Psicólogo de ansiedad en Barcelona (Eixample) | Marc Hampshire',
-    desc: 'Psicólogo de ansiedad en el Eixample, Barcelona: terapia para el estrés, la preocupación constante y los ataques de pánico. Online en toda España. 70 €. Llamada gratuita.',
+    title: 'Psicólogo de ansiedad en Barcelona | Terapia y tratamiento (Eixample)',
+    desc: 'Terapia y tratamiento psicológico de la ansiedad en el Eixample, Barcelona: estrés, preocupación constante y ataques de pánico. También online. 70 €. Llamada gratuita.',
     crumb: 'Psicólogo para la ansiedad',
     h1: 'Psicólogo para la ansiedad en Barcelona',
-    lead: 'Terapia para la ansiedad, el estrés y los ataques de pánico con un psicólogo general sanitario colegiado. En consulta en el Eixample o por videollamada desde cualquier lugar de España.',
+    lead: 'Terapia y tratamiento psicológico para la ansiedad, el estrés y los ataques de pánico con un psicólogo general sanitario colegiado. En consulta en el Eixample o por videollamada desde cualquier lugar de España.',
     sections: [
       {
         h: 'Cómo puede manifestarse la ansiedad',
@@ -338,7 +338,7 @@ const CORE = [
   {
     lang: 'es',
     file: 'psicologo-eixample.html',
-    title: 'Psicólogo en el Eixample, Barcelona | Marc Hampshire',
+    title: 'Psicólogo en el Eixample (Barcelona) | Consulta en Diputació 153',
     desc: 'Psicólogo en el Eixample: consulta en Carrer de la Diputació 153 (metro Urgell) y en Clínica ART (Diputació 176). Terapia individual en castellano, catalán o inglés. 70 €.',
     crumb: 'Psicólogo en el Eixample',
     h1: 'Psicólogo en el Eixample, Barcelona',
@@ -378,7 +378,7 @@ const CORE = [
   {
     lang: 'es',
     file: 'psicologo-autoestima-barcelona.html',
-    title: 'Psicólogo para la autoestima en Barcelona (Eixample) | Marc Hampshire',
+    title: 'Psicólogo de autoestima en Barcelona | Terapia para la baja autoestima',
     desc: 'Terapia para la autoestima en el Eixample, Barcelona, y online: autoexigencia, inseguridad, necesidad de aprobación y autocrítica. Castellano, catalán o inglés. 70 €.',
     crumb: 'Psicólogo para la autoestima',
     h1: 'Psicólogo para la autoestima en Barcelona',
