@@ -4,19 +4,15 @@ const PRICE_ES = ['Terapia individual', '70 €', 'Las sesiones duran de 45 a 50
 const PROCESS_ES = {
   h: 'Cómo es el proceso',
   p: [
-    'Trabajo con un proceso de exploración, no con parches ni soluciones rápidas: primero entendemos qué te pasa y por qué se repite; después fijamos objetivos juntos.',
-    '<strong>Sesiones 1 a 3:</strong> son de exploración. Hablamos del motivo de consulta, de tu historia y de cómo vives lo que te pasa. No hay prisa por resolver nada.',
-    '<strong>Sesión 4:</strong> empieza el proceso. Hablamos de los objetivos y establecemos un plan. Los objetivos orientan el proceso, pero no lo agotan: seguimos explorando.',
-    'Suele ser un trabajo de duración media o larga, aunque también atiendo crisis puntuales.'
+    'Trabajo con un proceso de exploración, no con parches ni soluciones rápidas. <strong>Las sesiones 1 a 3</strong> son de exploración: hablamos de lo que te trae, de tu historia y de cómo lo vives, sin prisa por resolver nada.',
+    '<strong>En la sesión 4</strong> empieza el proceso: fijamos objetivos y un plan, que orientan el trabajo sin agotarlo. Suele ser un trabajo de duración media o larga, aunque también atiendo crisis puntuales.'
   ]
 };
 const PROCESS_EN = {
   h: 'What the process looks like',
   p: [
-    "I work through a process of exploration, not patches or quick fixes: first we understand what's happening and why it keeps repeating; then we set goals together.",
-    "<strong>Sessions 1 to 3:</strong> exploratory. We look at what brings you, your history and how you experience what's happening. There's no rush to solve anything.",
-    "<strong>Session 4:</strong> the process begins. We talk about goals and set out a plan. The goals guide the process but don't exhaust it: we keep exploring.",
-    "It's usually medium to long-term work, though I also see people for an acute crisis."
+    "I work through a process of exploration, not patches or quick fixes. <strong>Sessions 1 to 3</strong> are exploratory: we look at what brings you, your history and how you experience it, with no rush to solve anything.",
+    "<strong>In session 4</strong> the process begins: we set goals and a plan, which guide the work without exhausting it. It's usually medium to long-term work, though I also see people for an acute crisis."
   ]
 };
 const WHERE_ES = 'En mi consulta de Carrer de la Diputació 153 y en Clínica ART (Carrer de la Diputació 176), ambas en el Eixample, o por videollamada desde cualquier lugar de España.';
@@ -508,7 +504,7 @@ const EXTRA = [
   'psicologo-depresion-barcelona.html', 'psicologo-online-espana.html', 'psicologo-en-ingles-barcelona.html'
 ];
 const CA_KEEP = ['psicoleg-ansietat-barcelona.html', 'psicoleg-dol-barcelona.html', 'psicoleg-autoestima-barcelona.html', 'psicoleg-estres-burnout-barcelona.html',
-  'psicoleg-relacions-barcelona.html', 'psicoleg-eixample.html', 'psicoterapia-gestalt-barcelona.html', 'psicoleg-depressio-barcelona.html', 'psicoleg-en-linia-espanya.html'];
+  'psicoleg-relacions-barcelona.html', 'psicoleg-eixample.html', 'psicoleg-gestalt-barcelona.html', 'psicoleg-depressio-barcelona.html', 'psicoleg-en-linia-espanya.html'];
 const KEEP = new Set(EXTRA.concat(CA_KEEP));
 const NEW = require('./services-new-en.js')(CONSTS).concat(require('./services-new-es.js')(CONSTS), require('./services-new-ca.js')(CONSTS)).filter(x => KEEP.has(x.file));
 const ALL = CORE.concat(NEW, require('./services-more.js')(CONSTS));
@@ -519,7 +515,7 @@ const GROUPS = [
   ['psicologo-duelo-barcelona.html', 'grief-counselling-in-english.html', 'psicoleg-dol-barcelona.html'],
   ['psicologo-estres-burnout-barcelona.html', 'burnout-therapy-in-english.html', 'psicoleg-estres-burnout-barcelona.html'],
   ['psicologo-depresion-barcelona.html', 'depression-therapy-in-english.html', 'psicoleg-depressio-barcelona.html'],
-  ['terapia-gestalt-barcelona.html', 'gestalt-therapy-barcelona.html', 'psicoterapia-gestalt-barcelona.html'],
+  ['terapia-gestalt-barcelona.html', 'gestalt-therapy-barcelona.html', 'psicoleg-gestalt-barcelona.html'],
   ['psicologo-online-espana.html', 'online-therapy-in-english-spain.html', 'psicoleg-en-linia-espanya.html'],
   ['psicologo-autoestima-barcelona.html', 'self-esteem-therapy-barcelona.html', 'psicoleg-autoestima-barcelona.html'],
   ['psicologo-relaciones-pareja-barcelona.html', 'relationship-therapy-barcelona.html', 'psicoleg-relacions-barcelona.html'],
@@ -534,4 +530,7 @@ for (const g of GROUPS) {
   }
 }
 require('./services-extra.js')(ALL);
+// Price and location already appear in the price box and the contact block of every page: drop the repeated FAQs
+const DUP_FAQ = /^(¿Dónde son las sesiones\?|¿Cuánto cuesta una sesión\?|Where are sessions held\?|How much does a session cost\?|On són les sessions\?|Quant costa una sessió\?)$/;
+for (const s of ALL) s.faq = s.faq.filter(([q]) => !DUP_FAQ.test(q));
 module.exports = ALL;

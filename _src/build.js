@@ -294,6 +294,8 @@ ${style}
   return headHtml + before + main + after;
 }
 fs.writeFileSync(path.join(OUT, 'couples-therapy-in-english.html'), `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Marc Hampshire, Psychologist</title><meta name="robots" content="noindex"><link rel="canonical" href="${BASE}/en.html"><meta http-equiv="refresh" content="0; url=/en.html"></head><body><p><a href="/en.html">Marc Hampshire, English-speaking psychologist in Barcelona</a></p></body></html>\n`);
+// The Catalan Gestalt page moved to a Catalan URL (Dec 2026); the old URL forwards to it
+fs.writeFileSync(path.join(OUT, 'psicoterapia-gestalt-barcelona.html'), `<!doctype html><html lang="ca"><head><meta charset="utf-8"><title>Teràpia Gestalt a Barcelona · Marc Hampshire</title><meta name="robots" content="noindex"><link rel="canonical" href="${BASE}/psicoleg-gestalt-barcelona.html"><meta http-equiv="refresh" content="0; url=/psicoleg-gestalt-barcelona.html"></head><body><p><a href="/psicoleg-gestalt-barcelona.html">Teràpia Gestalt a Barcelona</a></p></body></html>\n`);
 const REVIEW = 'https://search.google.com/local/writereview?placeid=ChIJhSbvF2-jpBIR5Y-FHlcnc84';
 fs.writeFileSync(path.join(OUT, 'review.html'), `<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Reseña · Marc Hampshire</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${REVIEW}"><script>location.replace(${JSON.stringify(REVIEW)})</script></head><body><p><a href="${REVIEW}">Dejar una reseña en Google / Leave a Google review</a></p></body></html>\n`);
 // internal links from the main pages to the service pages
@@ -469,7 +471,7 @@ linkAreas('index.html', ES_AREAS); linkAreas('ca.html', CA_AREAS); linkAreas('en
 
 // Site-wide footer links (internal linking): pages in the same language + articles
 const LABELS = { es: ['Servicios', 'Artículos'], ca: ['Serveis', null], en: ['Services', 'Articles'] };
-for (const f of fs.readdirSync(OUT).filter(f => f.endsWith('.html') && !['couples-therapy-in-english.html', 'review.html'].includes(f))) {
+for (const f of fs.readdirSync(OUT).filter(f => f.endsWith('.html') && !['couples-therapy-in-english.html', 'review.html', 'psicoterapia-gestalt-barcelona.html'].includes(f))) {
   const fp = path.join(OUT, f); let h = fs.readFileSync(fp, 'utf8');
   const svc = SERVICES.find(o => o.file === f), art = ARTICLES.find(o => o.file === f);
   const lang = f === 'ca.html' ? 'ca' : f === 'en.html' || f === 'articles.html' ? 'en' : svc ? svc.lang : art ? art.lang : 'es';

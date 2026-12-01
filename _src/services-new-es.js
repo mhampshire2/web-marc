@@ -128,11 +128,11 @@ module.exports = C => {
     {
       lang: 'es',
       file: 'psicologo-en-ingles-barcelona.html',
-      title: 'Psicólogo en inglés en Barcelona (Eixample) | Marc Hampshire',
-      desc: 'Psicólogo que habla inglés en Barcelona (Eixample) y online: terapia en inglés con un psicólogo colegiado, también en castellano o catalán. 70 €.',
+      title: 'Psicólogo en inglés en Barcelona | Psicólogo nativo, Eixample y online',
+      desc: 'Psicólogo nativo en inglés en Barcelona (Eixample) y online: terapia en inglés con un psicólogo general sanitario colegiado, hijo de padre inglés. También en castellano o catalán. 70 €.',
       crumb: 'Psicólogo en inglés',
       h1: 'Psicólogo en inglés en Barcelona',
-      lead: 'Hablar de lo que sientes en tu propio idioma, sin tener que traducirte. Terapia en inglés con un psicólogo general sanitario colegiado para quien vive en Barcelona o en el resto de España.',
+      lead: 'Hablar de lo que sientes en tu propio idioma, sin tener que traducirte. Terapia en inglés con un psicólogo general sanitario colegiado y nativo en inglés, para quien vive en Barcelona o en el resto de España.',
       sections: [
         {
           h: 'Para quién puede ser útil',
@@ -140,8 +140,22 @@ module.exports = C => {
             ['Expatriados y profesionales desplazados', 'Personas que se han mudado a Barcelona y quieren apoyo en su idioma.'],
             ['Estudiantes internacionales', 'Erasmus, másteres y grados lejos de casa.'],
             ['Personas que llevan años en España', 'Que dominan el castellano pero sienten que lo importante lo dicen mejor en inglés.'],
-            ['Familias y parejas bilingües', 'Con culturas e idiomas mezclados.'],
+            ['Personas de familias bilingües o internacionales', 'Que han crecido o viven entre culturas e idiomas.'],
             ['Quien prefiere el inglés para hablar de emociones', 'Porque en su idioma de estudio o de trabajo le resulta más natural.']
+          ]
+        },
+        {
+          h: 'Por qué hacer terapia en tu idioma',
+          p: [
+            'Las emociones se aprenden en un idioma. Lo que sentimos de pequeños, los recuerdos importantes y la forma en que nos hablamos por dentro suelen estar en la lengua en la que crecimos. Cuando hablas de ello en otra lengua, a menudo queda una distancia: se entiende, pero no se siente igual.',
+            'En terapia esa distancia importa. Si tienes que buscar las palabras, es fácil quedarse en la superficie o explicar en lugar de sentir. En tu idioma puedes ir más despacio, matizar y decir las cosas tal como son para ti.'
+          ]
+        },
+        {
+          h: 'Entre dos idiomas, desde dentro',
+          p: [
+            'Nací en Barcelona y soy hijo de un padre de Essex (Londres) y una madre de Barcelona. El inglés es una de mis lenguas maternas y siempre he vivido entre esos dos mundos, así que conozco desde dentro lo que es sentirse de dos lugares a la vez.',
+            'Trabajo a menudo con personas de la comunidad internacional de Barcelona, presencialmente o online. No hace falta explicar el contexto de vivir fuera: forma parte de la conversación desde el principio.'
           ]
         },
         {
@@ -157,6 +171,8 @@ module.exports = C => {
       price: PRICE_ES,
       faq: [
         ['¿La terapia puede ser solo en inglés?', 'Sí. Desde la llamada inicial hasta las facturas, todo el proceso puede ser en inglés.'],
+        ['¿Eres nativo en inglés?', 'Sí. Mi padre es de Essex (Londres) y el inglés es una de mis lenguas maternas, junto con el castellano y el catalán.'],
+        ['Mi lengua materna no es el inglés. ¿Tiene sentido hacer la terapia en inglés?', 'Puede tenerlo si es el idioma en el que te sientes más cómodo para hablar de ti. Lo vemos en la llamada gratuita de 15 minutos.'],
         ['¿Puedo mezclar inglés y castellano?', 'Sí. Hay quien empieza en inglés y va incorporando el castellano, o al revés.'],
         ['¿Se puede hacer online?', 'Sí, por videollamada desde cualquier lugar de España.'],
         ['¿Estás colegiado?', 'Sí. Soy psicólogo general sanitario, colegiado en el Col·legi Oficial de Psicologia de Catalunya (nº 30868).'],

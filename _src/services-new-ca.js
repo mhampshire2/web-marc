@@ -4,10 +4,8 @@ module.exports = () => {
   const PROCESS_CA = {
     h: 'Com és el procés',
     p: [
-      "Treballo amb un procés d'exploració, no amb pedaços ni solucions ràpides: primer entenem què et passa i per què es repeteix; després fixem objectius junts.",
-      "<strong>Sessions 1 a 3:</strong> són d'exploració. Parlem del motiu de consulta, de la teva història i de com vius el que et passa. No hi ha pressa per resoldre res.",
-      "<strong>Sessió 4:</strong> comença el procés. Parlem dels objectius i establim un pla. Els objectius orienten el procés, però no l'esgoten: continuem explorant.",
-      'Sol ser un treball de durada mitjana o llarga, tot i que també atenc crisis puntuals.'
+      "Treballo amb un procés d'exploració, no amb pedaços ni solucions ràpides. <strong>Les sessions 1 a 3</strong> són d'exploració: parlem del que et porta, de la teva història i de com ho vius, sense pressa per resoldre res.",
+      "<strong>A la sessió 4</strong> comença el procés: fixem objectius i un pla, que orienten la feina sense esgotar-la. Sol ser un treball de durada mitjana o llarga, tot i que també atenc crisis puntuals."
     ]
   };
   const WHERE_CA = "A la meva consulta del carrer de la Diputació 153 i a Clínica ART (carrer de la Diputació 176), totes dues a l'Eixample, o per videotrucada des de qualsevol lloc d'Espanya.";
@@ -341,7 +339,7 @@ module.exports = () => {
     },
     {
       lang: 'ca',
-      file: 'psicoterapia-gestalt-barcelona.html',
+      file: 'psicoleg-gestalt-barcelona.html',
       title: 'Teràpia Gestalt a Barcelona (Eixample) | Psicoterapeuta Gestalt',
       desc: "Teràpia Gestalt individual a l'Eixample, Barcelona, i en línia, amb un psicòleg col·legiat format a l'Institut Gestalt. Present, adonar-se i responsabilitat. 70 €.",
       crumb: 'Teràpia Gestalt a Barcelona',

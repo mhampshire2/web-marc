@@ -89,7 +89,7 @@ module.exports = C => {
     {
       lang: 'en',
       file: 'psychologist-eixample-barcelona.html',
-      title: 'English-Speaking Psychologist in the Eixample, Barcelona | Marc Hampshire',
+      title: 'Psychologist in the Eixample, Barcelona | Diputació 153, near Urgell Metro',
       desc: 'Psychologist in the Eixample: practice at Carrer de la Diputació 153 (Urgell metro) and at Clínica ART (Diputació 176). Individual therapy in English, Spanish or Catalan. €70.',
       crumb: 'Psychologist in the Eixample',
       h1: 'Psychologist in the Eixample, Barcelona',
@@ -137,7 +137,7 @@ module.exports = C => {
     {
       lang: 'ca',
       file: 'psicoleg-en-angles-barcelona.html',
-      title: "Psicòleg en anglès a Barcelona (Eixample) | Marc Hampshire",
+      title: "Psicòleg en anglès a Barcelona | Psicòleg natiu, Eixample i en línia",
       desc: "Psicòleg que parla anglès a Barcelona (Eixample) i en línia: teràpia en anglès amb un psicòleg col·legiat, també en català o castellà. 70 €.",
       crumb: 'Psicòleg en anglès',
       h1: 'Psicòleg en anglès a Barcelona',
@@ -149,7 +149,21 @@ module.exports = C => {
             ['Expatriats i professionals desplaçats', "Persones que s'han mudat a Barcelona i volen suport en el seu idioma."],
             ['Estudiants internacionals', 'Erasmus, màsters i graus lluny de casa.'],
             ['Persones que fa anys que viuen aquí', "Que dominen el català o el castellà però senten que el que és important ho diuen millor en anglès."],
-            ['Famílies i parelles bilingües', 'Amb cultures i idiomes barrejats.']
+            ['Persones de famílies bilingües o internacionals', 'Que han crescut o viuen entre cultures i idiomes.']
+          ]
+        },
+        {
+          h: 'Per què fer teràpia en el teu idioma',
+          p: [
+            "Les emocions s'aprenen en un idioma. El que sentim de petits, els records importants i la manera com ens parlem per dins solen estar en la llengua en què hem crescut. Quan en parles en una altra llengua, sovint queda una distància: s'entén, però no se sent igual.",
+            "En teràpia aquesta distància importa. Si has de buscar les paraules, és fàcil quedar-se a la superfície o explicar en lloc de sentir. En el teu idioma pots anar més a poc a poc, matisar i dir les coses tal com són per a tu."
+          ]
+        },
+        {
+          h: 'Entre dos idiomes, des de dins',
+          p: [
+            "Vaig néixer a Barcelona i sóc fill d'un pare d'Essex (Londres) i una mare de Barcelona. L'anglès és una de les meves llengües maternes i sempre he viscut entre aquests dos móns, així que conec des de dins què vol dir sentir-se de dos llocs alhora.",
+            "Treballo sovint amb persones de la comunitat internacional de Barcelona, presencialment o en línia."
           ]
         },
         {
