@@ -345,7 +345,7 @@ ${pg.body}
 for (const pg of LEGAL) fs.writeFileSync(path.join(OUT, pg.file), legalPage(pg, shells.es));
 
 // --- Articles
-const ARTICLES = [];
+const ARTICLES = require('./articles.js');
 const MONTHS = { en: ['January','February','March','April','May','June','July','August','September','October','November','December'],
   es: ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'] };
 const fmtDate = (iso, lang) => { const [y, m, d] = iso.split('-').map(Number); return lang === 'en' ? `${d} ${MONTHS.en[m - 1]} ${y}` : `${d} de ${MONTHS.es[m - 1]} de ${y}`; };
@@ -487,7 +487,7 @@ const today = new Date().toISOString().slice(0, 10);
 const langUrls = Object.values(URLS).map(u => `  <url>\n    <loc>${BASE}${u}</loc>\n    <lastmod>${today}</lastmod>\n${Object.entries(URLS).map(([l, x]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE}${x}"/>`).join('\n')}\n  </url>`);
 const svcUrls = SERVICES.map(svc => `  <url>\n    <loc>${BASE}/${svc.file}</loc>\n    <lastmod>${today}</lastmod>\n${svc.alt ? [`    <xhtml:link rel="alternate" hreflang="${svc.lang}" href="${BASE}/${svc.file}"/>`, ...Object.entries(svc.alt).map(([l, f]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE}/${f}"/>`)].join('\n') + '\n' : ''}  </url>`);
 const plainUrl = f => `  <url>\n    <loc>${BASE}/${f}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`;
-const extraUrls = ['supervision-terapeutas.html'].map(plainUrl);
+const extraUrls = ['supervision-terapeutas.html', ...(ARTICLES.length ? ['articles.html'] : []), ...ARTICLES.map(a => a.file)].map(plainUrl);
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${langUrls.concat(svcUrls, extraUrls).join('\n')}\n</urlset>\n`);
 // llms.txt: plain-language summary for AI assistants and crawlers
 const llmsList = lang => SERVICES.filter(o => o.lang === lang).map(o => `- [${o.crumb}](${BASE}/${o.file}): ${o.desc}`).join('\n');
