@@ -8,7 +8,7 @@ module.exports = C => {
     {
       lang: 'en',
       file: 'self-esteem-therapy-barcelona.html',
-      title: 'Self-Esteem Therapy in Barcelona (Eixample) | In English',
+      title: 'Self-Esteem Therapy in English | Barcelona & Online in Spain',
       desc: 'Therapy in English for self-esteem in the Eixample, Barcelona, and online: perfectionism, insecurity, need for approval and harsh self-criticism. €70.',
       crumb: 'Self-esteem therapy',
       h1: 'Self-esteem therapy in Barcelona',

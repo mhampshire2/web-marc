@@ -63,8 +63,8 @@ const CORE = [
   {
     lang: 'en',
     file: 'therapy-for-expats.html',
-    title: 'Expat Therapist in Barcelona | Therapy & Counselling in English',
-    desc: 'Expat therapist in Barcelona: therapy and counselling in English for expats and international students. Native-speaking psychologist, Eixample or online.',
+    title: 'Expat Therapist in Barcelona & Spain | Counselling in English',
+    desc: 'Expat therapist in Barcelona: therapy and counseling in English for expats, international students and relocated professionals. Native-speaking psychologist, Eixample or online across Spain.',
     crumb: 'Therapy for expats',
     h1: 'Therapy and counselling for expats in Barcelona',
     lead: "Moving to Barcelona can be exciting and, at the same time, lonely and disorienting. I'm half English and have lived between two cultures myself, and I offer therapy and counselling in English to expats, international students and relocated professionals, in person or online.",
@@ -93,6 +93,7 @@ const CORE = [
     price: PRICE_EN,
     faq: [
       ["Can I start therapy if I don't speak Spanish?", 'Yes. The whole process can be in English: the first call, sessions, messages and invoices.'],
+      ['Is this counseling, counselling or psychotherapy?', "Whatever you call it, it's the same thing here: talking therapy with a licensed health psychologist (Psicólogo General Sanitario, COPC 30868), which is the professional title required in Spain to offer psychological care privately. I'm also trained as a Gestalt psychotherapist."],
       ['Do you work with international students?', 'Yes. Many students come to therapy for stress, loneliness, homesickness or decisions about the future.'],
       ['I live outside Barcelona. Can we work online?', 'Yes, by video call from anywhere in Spain.'],
       ['Can you provide invoices for my insurance?', 'I provide an invoice for every session. Whether it is reimbursed depends on your insurer, so check your policy first.'],
@@ -103,7 +104,7 @@ const CORE = [
   {
     lang: 'en',
     file: 'depression-therapy-in-english.html',
-    title: 'Depression Therapy in English in Barcelona | Marc Hampshire',
+    title: 'Depression Therapy in English | Barcelona & Online in Spain',
     desc: 'Therapy for depression and low mood in English with a native-speaking psychologist in Barcelona (Eixample) or online across Spain. Free 15-minute call.',
     crumb: 'Depression therapy in English',
     h1: 'Depression therapy in English in Barcelona',
@@ -180,7 +181,7 @@ const CORE = [
     lang: 'en',
     file: 'grief-counselling-in-english.html',
     alt: { es: 'psicologo-duelo-barcelona.html' },
-    title: 'Grief Counselling in English in Barcelona | Marc Hampshire',
+    title: 'Grief Counselling in English | Barcelona & Online in Spain',
     desc: 'Grief counselling in English with a native-speaking psychologist in Barcelona or online: bereavement, loss from abroad, break-ups. Free 15-min call.',
     crumb: 'Grief counselling in English',
     h1: 'Grief counselling in English in Barcelona',

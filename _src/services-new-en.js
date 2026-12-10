@@ -6,7 +6,7 @@ module.exports = C => {
     {
       lang: 'en',
       file: 'gestalt-therapy-barcelona.html',
-      title: 'Gestalt Therapy in Barcelona | Gestalt Psychotherapist in English',
+      title: 'Gestalt Therapy in Barcelona & Spain | Gestalt Psychotherapist in English',
       desc: 'Gestalt therapy in Barcelona (Eixample) and online, in English, Spanish or Catalan, with a licensed psychologist trained at the Institut Gestalt. Free 15-minute call.',
       crumb: 'Gestalt therapy in Barcelona',
       h1: 'Gestalt therapy in Barcelona',
