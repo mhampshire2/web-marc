@@ -470,6 +470,8 @@ linkAreas('index.html', ES_AREAS); linkAreas('ca.html', CA_AREAS); linkAreas('en
 
 // Site-wide footer links (internal linking): pages in the same language + articles
 const LABELS = { es: ['Servicios', 'Artículos'], ca: ['Serveis', null], en: ['Services', 'Articles'] };
+const PT_URL = 'https://www.psychologytoday.com/es/psicologos-psicoterapeutas/marc-hampshire-vinamata-barcelona-bc/1533085';
+const PT_LABEL = { es: 'Perfil verificado en Psychology Today', ca: 'Perfil verificat a Psychology Today', en: 'Verified profile on Psychology Today' };
 for (const f of fs.readdirSync(OUT).filter(f => f.endsWith('.html') && !['couples-therapy-in-english.html', 'review.html', 'psicoterapia-gestalt-barcelona.html'].includes(f))) {
   const fp = path.join(OUT, f); let h = fs.readFileSync(fp, 'utf8');
   const svc = SERVICES.find(o => o.file === f), art = ARTICLES.find(o => o.file === f);
@@ -479,6 +481,7 @@ for (const f of fs.readdirSync(OUT).filter(f => f.endsWith('.html') && !['couple
   const arts = ARTICLES.filter(o => o.lang === lang);
   let nav = `<nav aria-label="${label}" style="flex-basis:100%;line-height:1.9"><b>${label}:</b> ${pages.map(o => `<a href="/${o.file}">${o.crumb}</a>`).join(' · ')}</nav>\n  `;
   if (artLabel && arts.length) nav += `<nav aria-label="${artLabel}" style="flex-basis:100%;line-height:1.9"><b><a href="/${L[lang].idx}">${artLabel}</a>:</b> ${arts.map(o => `<a href="/${o.file}">${o.crumb}</a>`).join(' · ')}</nav>\n  `;
+  nav += `<span style="flex-basis:100%"><a href="${PT_URL}" target="_blank" rel="noopener">${PT_LABEL[lang]}</a></span>\n  `;
   h = h.replace('<footer>\n', '<footer>\n    ' + nav);
   fs.writeFileSync(fp, h);
 }
