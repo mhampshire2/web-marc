@@ -62,8 +62,8 @@ const VIEW = {
       'Las tres primeras sesiones son de exploración y en la cuarta empieza el proceso: hablamos de los objetivos y establecemos un plan. Si buscas consejos o una solución rápida, probablemente no soy tu terapeuta. <a href="/terapia-gestalt-barcelona.html">Más sobre la terapia Gestalt</a>.'
     ],
     faq: [
-      ['¿Cuánto cuesta y cuánto dura una sesión?', '70 € por sesión individual, de 45 a 50 minutos.'],
-      ['¿Haces terapia de pareja?', 'No. Trabajo en terapia individual. Muchas dificultades de pareja se pueden trabajar desde uno mismo.']
+      ['¿Cuánto cuesta y cuánto dura una sesión?', '70 € la sesión individual, de 45 a 50 minutos, y 90 € la de pareja.'],
+      ['¿Haces terapia de pareja?', 'Sí. Hago terapia individual y de pareja; la sesión de pareja cuesta 90 €.']
     ]
   }
 };

@@ -8,4 +8,4 @@ Estos archivos generan las páginas HTML de la raíz del repo. No se publican (v
 
 Para construir: copia `marc.jpg` del repo junto a estos archivos si hace falta y ejecuta `node build.js` (Node 18+). Los HTML resultantes van a la raíz del repo; Vercel despliega solo al hacer commit en `main`.
 
-Notas: tono clínico-humanista; precio 70 €; NO terapia de pareja; proceso de exploración (3 sesiones) y objetivos en la 4.ª; no inventar datos (forma de pago, plataformas, direcciones) sin confirmación de Marc.
+Notas: tono clínico-humanista; precio 70 €; terapia individual (70 €) y de pareja (90 €); proceso de exploración (3 sesiones) y objetivos en la 4.ª; no inventar datos (forma de pago, plataformas, direcciones) sin confirmación de Marc.

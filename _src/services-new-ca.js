@@ -179,8 +179,8 @@ module.exports = () => {
     {
       lang: 'ca',
       file: 'psicoleg-relacions-barcelona.html',
-      title: 'Psicòleg per a relacions i parella a Barcelona | Teràpia individual',
-      desc: "Teràpia individual per a dificultats de parella i relacions a l'Eixample, Barcelona, i en línia: dependència emocional, gelosia, ruptures i patrons que es repeteixen. 70 €.",
+      title: 'Psicòleg per a relacions i parella a Barcelona | Teràpia individual i de parella',
+      desc: "Teràpia individual i de parella a l'Eixample, Barcelona, i en línia: dependència emocional, gelosia, ruptures i patrons que es repeteixen. 70 € individual, 90 € parella.",
       crumb: 'Psicòleg per a relacions i parella',
       h1: 'Psicòleg per a relacions i parella a Barcelona',
       lead: "Quan les teves relacions et donen més angoixa que calma, o acabes sempre al mateix lloc. Teràpia individual amb un psicòleg general sanitari col·legiat, a l'Eixample o per videotrucada.",
@@ -201,7 +201,7 @@ module.exports = () => {
           p: [
             "La manera com ens vinculem s'aprèn aviat i tendeix a repetir-se. En teràpia intentem entendre la teva: què busques en els altres, què temes i què fas, de vegades sense adonar-te'n, per protegir-te.",
             "Treballo des de la psicoteràpia Gestalt i la psicoanàlisi relacional. La mateixa relació terapèutica és part del procés: un lloc on aquests patrons apareixen, on pots veure'ls mentre passen i provar maneres noves d'estar amb una altra persona.",
-            "Treballo en teràpia individual: no faig teràpia de parella amb els dos membres. Si és el que busqueu, a la trucada gratuïta et puc orientar."
+            "Treballo en teràpia individual i també faig teràpia de parella, amb els dos membres. Si no saps què et convé més, ho parlem a la trucada gratuïta."
           ]
         },
         PROCESS_CA
@@ -209,7 +209,7 @@ module.exports = () => {
       note: "Si pateixes violència en la teva relació, pots trucar al 016 (gratuït i confidencial, les 24 hores). En una emergència, truca al 112.",
       price: PRICE_CA,
       faq: [
-        ['Fas teràpia de parella?', "No. La meva feina és la teràpia individual. Moltes dificultats de parella es poden treballar des d'un mateix, i si necessiteu teràpia de parella et puc orientar."],
+        ['Fas teràpia de parella?', "Sí. Faig teràpia individual i de parella; la sessió de parella costa 90 €. Moltes dificultats de parella també es poden treballar des d'un mateix."],
         ['Em pot ajudar si la meva parella no vol venir?', "Sí. Quan canvia la teva manera d'estar en la relació, la relació també es mou."],
         ['I si ara no tinc parella?', 'També. Moltes persones vénen precisament perquè els costa començar o mantenir una relació.'],
         ['També treballes les ruptures?', 'Sí. Perdre una relació és una pèrdua; pots llegir-ne més a la pàgina de <a href="/psicoleg-dol-barcelona.html">dol</a>.'],
@@ -232,7 +232,7 @@ module.exports = () => {
           list: [
             ['Ansietat i estrès', 'Preocupació constant, atacs de pànic, problemes de son o tensió física.'],
             ["Estat d'ànim baix", "Tristesa, apatia o la sensació que res et motiva."],
-            ['Relacions', 'Dificultats en les teves relacions (de parella, familiars o d\'un altre tipus), patrons que es repeteixen i dependència emocional. Treballo en teràpia individual.'],
+            ['Relacions', 'Dificultats en les teves relacions (de parella, familiars o d\'un altre tipus), patrons que es repeteixen i dependència emocional. Treballo en teràpia individual i de parella.'],
             ['Dol', 'Pèrdues, ruptures i canvis vitals difícils de processar.'],
             ['Autoestima', 'Autocrítica, inseguretat i la sensació de no ser suficient.'],
             ['Addiccions', 'Consum problemàtic d\'alcohol o d\'altres substàncies i conductes compulsives.']

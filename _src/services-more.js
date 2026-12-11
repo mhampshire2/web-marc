@@ -47,8 +47,8 @@ module.exports = C => {
     {
       lang: 'en',
       file: 'relationship-therapy-barcelona.html',
-      title: 'Relationship Issues Therapy in Barcelona | Individual Therapy in English',
-      desc: 'Individual therapy in English for relationship difficulties in the Eixample, Barcelona, and online: emotional dependency, jealousy, break-ups and repeating patterns. €70.',
+      title: 'Relationship and Couples Therapy in Barcelona | In English',
+      desc: 'Individual and couples therapy in English in the Eixample, Barcelona, and online: emotional dependency, jealousy, break-ups and repeating patterns. €70 individual, €90 couples.',
       crumb: 'Relationship issues',
       h1: 'Therapy for relationship issues in Barcelona',
       lead: 'When your relationships bring you more anxiety than calm, or you keep ending up in the same place. Individual therapy with a licensed health psychologist, in the Eixample or by video call.',
@@ -69,7 +69,7 @@ module.exports = C => {
           p: [
             'The way we bond is learned early and tends to repeat. In therapy we try to understand yours: what you look for in others, what you fear and what you do, sometimes without realising, to protect yourself.',
             'I work from Gestalt psychotherapy and relational psychoanalysis. The therapeutic relationship itself is part of the process: a place where those patterns show up, where you can see them as they happen and try new ways of being with another person.',
-            "I work in individual therapy: I don't offer couples therapy with both partners. If that's what you're looking for, I can point you in the right direction in the free call."
+            "I work with individuals and also offer couples therapy with both partners. If you're not sure which fits, we can talk it through in the free call."
           ]
         },
         PROCESS_EN
@@ -77,7 +77,7 @@ module.exports = C => {
       note: 'If you are experiencing violence in your relationship, in Spain you can call 016 (free, confidential, 24 hours). In an emergency, call 112.',
       price: PRICE_EN,
       faq: [
-        ['Do you offer couples therapy?', "No. I work in individual therapy. Many relationship difficulties can be worked on from your side, and if you need couples therapy I can point you to someone."],
+        ['Do you offer couples therapy?', "Yes. I offer individual and couples therapy; a couples session is €90. Many relationship difficulties can also be worked on from your side."],
         ["Can it help if my partner doesn't want to come?", 'Yes. When the way you are in the relationship changes, the relationship moves too.'],
         ["What if I'm not in a relationship right now?", 'That works too. Many people come precisely because they find it hard to start or keep a relationship.'],
         ['Do you work with break-ups?', 'Yes. Losing a relationship is a loss; read more on the <a href="/grief-counselling-in-english.html">grief</a> page.'],
@@ -129,8 +129,8 @@ module.exports = C => {
         ['How do I book a first appointment?', 'You can book a free 15-minute call, book an in-person session directly or message me on WhatsApp.'],
         ['Do you work in English?', 'Yes. I work in English, Spanish and Catalan.'],
         ['How do I pay?', 'By Bizum, bank transfer or cash, and you get an invoice for every session.'],
-        ['How much is a session and how long is it?', '€70 per individual session, 45 to 50 minutes.'],
-        ['Do you offer couples therapy?', 'No. I work in individual therapy.'],
+        ['How much is a session and how long is it?', '€70 per individual session, 45 to 50 minutes. Couples sessions are €90.'],
+        ['Do you offer couples therapy?', 'Yes. Couples sessions are €90.'],
         ['Do you work with teenagers?', 'Yes, with teenagers, adults and people over 65.']
       ]
     },

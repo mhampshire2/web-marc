@@ -57,7 +57,7 @@ function jsonLd(lang) {
     url: BASE + URLS[lang],
     image: BASE + '/marc.jpg',
     telephone: '+34624080367',
-    priceRange: '70 €',
+    priceRange: '70-90 €',
     address: { '@type': 'PostalAddress', streetAddress: 'Carrer de la Diputació 153', postalCode: '08011', addressLocality: 'Barcelona', addressRegion: 'Barcelona', addressCountry: 'ES' },
     geo: { '@type': 'GeoCoordinates', latitude: 41.3837933, longitude: 2.1580657 },
     hasMap: 'https://www.google.com/maps/search/?api=1&query=Marc+Hampshire+Psic%C3%B3logo&query_place_id=ChIJhSbvF2-jpBIR5Y-FHlcnc84',
@@ -496,11 +496,11 @@ fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="U
 const llmsList = lang => SERVICES.filter(o => o.lang === lang).map(o => `- [${o.crumb}](${BASE}/${o.file}): ${o.desc}`).join('\n');
 fs.writeFileSync(path.join(OUT, 'llms.txt'), `# Marc Hampshire Viñamata, psychologist and Gestalt psychotherapist in Barcelona
 
-> Licensed health psychologist (Psicólogo General Sanitario, COPC 30868) and Gestalt psychotherapist. Individual psychotherapy in English, Spanish or Catalan, in person in the Eixample (Barcelona) and online across Spain. English is one of his native languages. He does not offer couples therapy: individual therapy only.
+> Licensed health psychologist (Psicólogo General Sanitario, COPC 30868) and Gestalt psychotherapist. Individual psychotherapy in English, Spanish or Catalan, in person in the Eixample (Barcelona) and online across Spain. English is one of his native languages. He offers individual and couples therapy.
 
 - Address: Carrer de la Diputació 153, 08011 Barcelona (also works at Clínica ART, Carrer de la Diputació 176)
 - Hours: Tuesday to Thursday 16:00-21:00, Friday 15:00-19:30
-- Price: 70 EUR per individual session (45-50 minutes). Invoice for every session.
+- Price: 70 EUR per individual session (45-50 minutes); 90 EUR per couples session. Invoice for every session.
 - Free 15-minute introductory call: https://calendar.app.google/oP3mJpvH2ySd55uu7
 - Phone and WhatsApp: +34 624 08 03 67
 - Approach: Gestalt psychotherapy and relational psychoanalysis. Process of exploration (three exploratory sessions, goals in the fourth), usually medium to long term. Not a quick-fix or technique-based approach.

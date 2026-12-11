@@ -346,7 +346,7 @@ const CORE = [
         list: [
           ['Ansiedad y estrés', 'Preocupación constante, ataques de pánico, problemas de sueño o tensión física.'],
           ['Estado de ánimo bajo', 'Tristeza, apatía o la sensación de que nada te motiva.'],
-          ['Relaciones', 'Dificultades en tus relaciones (de pareja, familiares o de otro tipo), patrones que se repiten y dependencia emocional. Trabajo en terapia individual.'],
+          ['Relaciones', 'Dificultades en tus relaciones (de pareja, familiares o de otro tipo), patrones que se repiten y dependencia emocional. Trabajo en terapia individual y de pareja.'],
           ['Duelo', 'Pérdidas, rupturas y cambios vitales difíciles de procesar.'],
           ['Autoestima', 'Autocrítica, inseguridad y la sensación de no ser suficiente.'],
           ['Adicciones', 'Consumo problemático de alcohol u otras sustancias y conductas compulsivas.']
@@ -414,8 +414,8 @@ const CORE = [
   {
     lang: 'es',
     file: 'psicologo-relaciones-pareja-barcelona.html',
-    title: 'Psicólogo para relaciones y pareja en Barcelona | Terapia individual',
-    desc: 'Terapia individual para dificultades de pareja y relaciones en el Eixample, Barcelona, y online: dependencia emocional, celos, rupturas y patrones que se repiten. 70 €.',
+    title: 'Psicólogo para relaciones y pareja en Barcelona | Terapia individual y de pareja',
+    desc: 'Terapia individual y de pareja en el Eixample, Barcelona, y online: dependencia emocional, celos, rupturas y patrones que se repiten. 70 € individual, 90 € pareja.',
     crumb: 'Psicólogo para relaciones y pareja',
     h1: 'Psicólogo para relaciones y pareja en Barcelona',
     lead: 'Cuando tus relaciones te dan más angustia que calma, o acabas siempre en el mismo sitio. Terapia individual con un psicólogo general sanitario colegiado, en el Eixample o por videollamada.',
@@ -436,7 +436,7 @@ const CORE = [
         p: [
           'La forma en que nos vinculamos se aprende pronto y tiende a repetirse. En terapia intentamos entender la tuya: qué buscas en los demás, qué temes y qué haces, a veces sin darte cuenta, para protegerte.',
           'Trabajo desde la psicoterapia Gestalt y el psicoanálisis relacional. La propia relación terapéutica es parte del proceso: un lugar donde esos patrones aparecen, donde puedes verlos mientras ocurren y probar formas nuevas de estar con otra persona.',
-          'Trabajo en terapia individual: no hago terapia de pareja con los dos miembros. Si es lo que buscáis, en la llamada gratuita te puedo orientar.'
+          'Trabajo en terapia individual y también hago terapia de pareja, con los dos miembros. Si no sabes qué encaja más, lo vemos en la llamada gratuita.'
         ]
       },
       PROCESS_ES
@@ -444,7 +444,7 @@ const CORE = [
     note: 'Si sufres violencia en tu relación, puedes llamar al 016 (gratuito y confidencial, las 24 horas). En una emergencia, llama al 112.',
     price: PRICE_ES,
     faq: [
-      ['¿Haces terapia de pareja?', 'No. Mi trabajo es la terapia individual. Muchas dificultades de pareja se pueden trabajar desde uno mismo, y si necesitáis terapia de pareja te puedo orientar.'],
+      ['¿Haces terapia de pareja?', 'Sí. Hago terapia individual y de pareja; la sesión de pareja cuesta 90 €. Muchas dificultades de pareja también se pueden trabajar desde uno mismo.'],
       ['¿Me puede ayudar si mi pareja no quiere venir?', 'Sí. Cuando cambia tu manera de estar en la relación, la relación también se mueve.'],
       ['¿Y si ahora no tengo pareja?', 'También. Muchas personas vienen precisamente porque les cuesta empezar o mantener una relación.'],
       ['¿También trabajas las rupturas?', 'Sí. Perder una relación es una pérdida; puedes leer más en la página de <a href="/psicologo-duelo-barcelona.html">duelo</a>.'],
