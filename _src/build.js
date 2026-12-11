@@ -187,6 +187,7 @@ const L = {
         facts: ['Col·legiat COPC núm. 30868', 'Català, castellà i anglès', '70 € · sessions de 45-50 min', 'Presencial a Barcelona · en línia a tot Espanya'],
         fees: 'Preu', seeAll: 'Veure totes les sessions i preus', faq: 'Preguntes freqüents', locale: 'ca_ES', more: 'Més sobre com et puc ajudar:' }
 };
+const ARTICLES = require('./articles.js');
 function servicePage(svc, shell) {
   const lang = svc.lang, t = L[lang];
   const startMain = shell.indexOf('<main id="top">');
@@ -221,6 +222,8 @@ function servicePage(svc, shell) {
   }).join('\n');
   const related = SERVICES.filter(o => o.lang === lang && o.file !== svc.file);
   const relatedHtml = `<p class="muted" style="margin-top:28px">${t.more} ${related.map(o => `<a href="/${o.file}">${o.crumb}</a>`).join(' · ')}</p>`;
+  const arts = ARTICLES.filter(a => a.lang === lang && (a.related || []).includes(svc.file));
+  const readHtml = arts.length ? `<p class="muted" style="margin-top:12px">${lang === 'en' ? 'Further reading' : lang === 'ca' ? 'Per llegir més' : 'Para leer más'}: ${arts.map(a => `<a href="/${a.file}">${a.crumb}</a>`).join(' · ')}</p>` : '';
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: svc.faq.map(([q, a]) => ({ '@type': 'Question', name: strip(q), acceptedAnswer: { '@type': 'Answer', text: strip(a) } })) };
   const crumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: t.homeName, item: BASE + t.home },
@@ -263,6 +266,7 @@ ${sections}
 ${svc.faq.map(([q, a]) => `        <details><summary>${q}</summary><p>${a}</p></details>`).join('\n')}
       </div>
       ${relatedHtml}
+      ${readHtml}
     </div>
   </section>
 
@@ -345,7 +349,7 @@ ${pg.body}
 for (const pg of LEGAL) fs.writeFileSync(path.join(OUT, pg.file), legalPage(pg, shells.es));
 
 // --- Articles
-const ARTICLES = require('./articles.js');
+
 const MONTHS = { en: ['January','February','March','April','May','June','July','August','September','October','November','December'],
   es: ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'] };
 const fmtDate = (iso, lang) => { const [y, m, d] = iso.split('-').map(Number); return lang === 'en' ? `${d} ${MONTHS.en[m - 1]} ${y}` : `${d} de ${MONTHS.es[m - 1]} de ${y}`; };
