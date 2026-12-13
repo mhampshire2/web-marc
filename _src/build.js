@@ -26,17 +26,17 @@ for (const e of i18nElements(src)) T.es[e.key] = e.inner;
 
 const META = {
   es: {
-    title: 'Psicólogo y psicoterapeuta Gestalt en Barcelona (Eixample) | Marc Hampshire',
+    title: 'Psicólogo y psicoterapeuta Gestalt en Barcelona | Marc Hampshire',
     desc: 'Psicólogo general sanitario y psicoterapeuta Gestalt en el Eixample y online. Psicoterapia individual para ansiedad, autoestima, relaciones, duelo o burnout, en castellano, catalán o inglés.',
     locale: 'es_ES', job: 'Psicólogo general sanitario y psicoterapeuta Gestalt'
   },
   ca: {
-    title: 'Psicòleg i psicoterapeuta Gestalt a Barcelona (Eixample) | Marc Hampshire',
+    title: 'Psicòleg i psicoterapeuta Gestalt a Barcelona | Marc Hampshire',
     desc: "Psicòleg general sanitari i psicoterapeuta Gestalt a l'Eixample i en línia. Psicoteràpia individual per a ansietat, autoestima, relacions, dol o burnout, en català, castellà o anglès.",
     locale: 'ca_ES', job: 'Psicòleg general sanitari i psicoterapeuta Gestalt'
   },
   en: {
-    title: 'English-Speaking Psychologist & Gestalt Psychotherapist in Barcelona | Marc Hampshire',
+    title: 'English-Speaking Psychologist in Barcelona | Marc Hampshire',
     desc: 'Native English-speaking licensed psychologist and Gestalt psychotherapist in Barcelona (Eixample) and online across Spain. Psychotherapy in English. Free 15-minute call.',
     locale: 'en_GB', job: 'Licensed health psychologist (Psicólogo General Sanitario) and Gestalt psychotherapist'
   }

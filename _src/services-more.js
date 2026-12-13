@@ -89,7 +89,7 @@ module.exports = C => {
     {
       lang: 'en',
       file: 'psychologist-eixample-barcelona.html',
-      title: 'Psychologist in the Eixample, Barcelona | Diputació 153, near Urgell Metro',
+      title: 'Psychologist in the Eixample, Barcelona (near Urgell Metro)',
       desc: 'Psychologist in the Eixample: practice at Carrer de la Diputació 153 (Urgell metro) and at Clínica ART (Diputació 176). Individual therapy in English, Spanish or Catalan. €70.',
       crumb: 'Psychologist in the Eixample',
       h1: 'Psychologist in the Eixample, Barcelona',
@@ -137,7 +137,7 @@ module.exports = C => {
     {
       lang: 'ca',
       file: 'psicoleg-en-angles-barcelona.html',
-      title: "Psicòleg en anglès a Barcelona | Psicòleg natiu, Eixample i en línia",
+      title: "Psicòleg en anglès a Barcelona | Natiu, Eixample i en línia",
       desc: "Psicòleg que parla anglès a Barcelona (Eixample) i en línia: teràpia en anglès amb un psicòleg col·legiat, també en català o castellà. 70 €.",
       crumb: 'Psicòleg en anglès',
       h1: 'Psicòleg en anglès a Barcelona',

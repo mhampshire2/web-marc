@@ -179,7 +179,7 @@ module.exports = () => {
     {
       lang: 'ca',
       file: 'psicoleg-relacions-barcelona.html',
-      title: 'Psicòleg per a relacions i parella a Barcelona | Teràpia individual i de parella',
+      title: 'Psicòleg de parella i relacions a Barcelona | Marc Hampshire',
       desc: "Teràpia individual i de parella a l'Eixample, Barcelona, i en línia: dependència emocional, gelosia, ruptures i patrons que es repeteixen. 70 € individual, 90 € parella.",
       crumb: 'Psicòleg per a relacions i parella',
       h1: 'Psicòleg per a relacions i parella a Barcelona',
@@ -380,7 +380,7 @@ module.exports = () => {
     {
       lang: 'ca',
       file: 'psicoleg-en-linia-espanya.html',
-      title: 'Psicòleg en línia a Espanya | Teràpia per videotrucada | Marc Hampshire',
+      title: 'Psicòleg en línia a Espanya | Teràpia per videotrucada',
       desc: "Teràpia psicològica en línia a tot Espanya amb un psicòleg general sanitari col·legiat (COPC 30868): català, castellà o anglès. Sessions per videotrucada, 70 €.",
       crumb: 'Psicòleg en línia',
       h1: 'Psicòleg en línia a Espanya',
