@@ -26,17 +26,17 @@ for (const e of i18nElements(src)) T.es[e.key] = e.inner;
 
 const META = {
   es: {
-    title: 'Psicólogo y psicoterapeuta Gestalt en Barcelona (Eixample) | Marc Hampshire',
+    title: 'Psicólogo y psicoterapeuta Gestalt en Barcelona | Marc Hampshire',
     desc: 'Psicólogo general sanitario y psicoterapeuta Gestalt en el Eixample y online. Psicoterapia individual para ansiedad, autoestima, relaciones, duelo o burnout, en castellano, catalán o inglés.',
     locale: 'es_ES', job: 'Psicólogo general sanitario y psicoterapeuta Gestalt'
   },
   ca: {
-    title: 'Psicòleg i psicoterapeuta Gestalt a Barcelona (Eixample) | Marc Hampshire',
+    title: 'Psicòleg i psicoterapeuta Gestalt a Barcelona | Marc Hampshire',
     desc: "Psicòleg general sanitari i psicoterapeuta Gestalt a l'Eixample i en línia. Psicoteràpia individual per a ansietat, autoestima, relacions, dol o burnout, en català, castellà o anglès.",
     locale: 'ca_ES', job: 'Psicòleg general sanitari i psicoterapeuta Gestalt'
   },
   en: {
-    title: 'English-Speaking Psychologist & Gestalt Psychotherapist in Barcelona | Marc Hampshire',
+    title: 'English-Speaking Psychologist in Barcelona | Marc Hampshire',
     desc: 'Native English-speaking licensed psychologist and Gestalt psychotherapist in Barcelona (Eixample) and online across Spain. Psychotherapy in English. Free 15-minute call.',
     locale: 'en_GB', job: 'Licensed health psychologist (Psicólogo General Sanitario) and Gestalt psychotherapist'
   }
@@ -296,7 +296,8 @@ ${style}
 `;
   return headHtml + before + main + after;
 }
-fs.writeFileSync(path.join(OUT, 'couples-therapy-in-english.html'), `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Marc Hampshire, Psychologist</title><meta name="robots" content="noindex"><link rel="canonical" href="${BASE}/en.html"><meta http-equiv="refresh" content="0; url=/en.html"></head><body><p><a href="/en.html">Marc Hampshire, English-speaking psychologist in Barcelona</a></p></body></html>\n`);
+// Old couples URL forwards to the relationship and couples therapy page (couples therapy offered since Dec 2026)
+fs.writeFileSync(path.join(OUT, 'couples-therapy-in-english.html'), `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Couples Therapy in English in Barcelona · Marc Hampshire</title><meta name="robots" content="noindex"><link rel="canonical" href="${BASE}/relationship-therapy-barcelona.html"><meta http-equiv="refresh" content="0; url=/relationship-therapy-barcelona.html"></head><body><p><a href="/relationship-therapy-barcelona.html">Couples and relationship therapy in English in Barcelona</a></p></body></html>\n`);
 // The Catalan Gestalt page moved to a Catalan URL (Dec 2026); the old URL forwards to it
 fs.writeFileSync(path.join(OUT, 'psicoterapia-gestalt-barcelona.html'), `<!doctype html><html lang="ca"><head><meta charset="utf-8"><title>Teràpia Gestalt a Barcelona · Marc Hampshire</title><meta name="robots" content="noindex"><link rel="canonical" href="${BASE}/psicoleg-gestalt-barcelona.html"><meta http-equiv="refresh" content="0; url=/psicoleg-gestalt-barcelona.html"></head><body><p><a href="/psicoleg-gestalt-barcelona.html">Teràpia Gestalt a Barcelona</a></p></body></html>\n`);
 const REVIEW = 'https://search.google.com/local/writereview?placeid=ChIJhSbvF2-jpBIR5Y-FHlcnc84';
@@ -485,15 +486,25 @@ for (const f of fs.readdirSync(OUT).filter(f => f.endsWith('.html') && !['couple
   const arts = ARTICLES.filter(o => o.lang === lang);
   let nav = `<nav aria-label="${label}" style="flex-basis:100%;line-height:1.9"><b>${label}:</b> ${pages.map(o => `<a href="/${o.file}">${o.crumb}</a>`).join(' · ')}</nav>\n  `;
   if (artLabel && arts.length) nav += `<nav aria-label="${artLabel}" style="flex-basis:100%;line-height:1.9"><b><a href="/${L[lang].idx}">${artLabel}</a>:</b> ${arts.map(o => `<a href="/${o.file}">${o.crumb}</a>`).join(' · ')}</nav>\n  `;
+  if (lang === 'es') nav += `<nav aria-label="Para profesionales" style="flex-basis:100%;line-height:1.9"><b>Para profesionales:</b> <a href="/supervision-terapeutas.html">Supervisión grupal para terapeutas</a></nav>\n  `;
   nav += `<span style="flex-basis:100%"><a href="${PT_URL}" target="_blank" rel="noopener">${PT_LABEL[lang]}</a></span>\n  `;
   h = h.replace('<footer>\n', '<footer>\n    ' + nav);
   fs.writeFileSync(fp, h);
 }
 
 const today = new Date().toISOString().slice(0, 10);
-const langUrls = Object.values(URLS).map(u => `  <url>\n    <loc>${BASE}${u}</loc>\n    <lastmod>${today}</lastmod>\n${Object.entries(URLS).map(([l, x]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE}${x}"/>`).join('\n')}\n  </url>`);
-const svcUrls = SERVICES.map(svc => `  <url>\n    <loc>${BASE}/${svc.file}</loc>\n    <lastmod>${today}</lastmod>\n${svc.alt ? [`    <xhtml:link rel="alternate" hreflang="${svc.lang}" href="${BASE}/${svc.file}"/>`, ...Object.entries(svc.alt).map(([l, f]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE}/${f}"/>`)].join('\n') + '\n' : ''}  </url>`);
-const plainUrl = f => `  <url>\n    <loc>${BASE}/${f}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`;
+// lastmod = date of the last commit that changed the published page; today if this build changes it
+const { execSync } = require('child_process');
+const REPO = path.join(ROOT, '..');
+function lastmod(u) {
+  const f = u === '/' ? 'index.html' : u.replace(/^\//, '');
+  const built = path.join(OUT, f), live = path.join(REPO, f);
+  if (fs.existsSync(built) && fs.existsSync(live) && fs.readFileSync(built, 'utf8') !== fs.readFileSync(live, 'utf8')) return today;
+  try { return execSync(`git log -1 --format=%cs -- "${f}"`, { cwd: REPO }).toString().trim() || today; } catch (e) { return today; }
+}
+const langUrls = Object.values(URLS).map(u => `  <url>\n    <loc>${BASE}${u}</loc>\n    <lastmod>${lastmod(u)}</lastmod>\n${Object.entries(URLS).map(([l, x]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE}${x}"/>`).join('\n')}\n  </url>`);
+const svcUrls = SERVICES.map(svc => `  <url>\n    <loc>${BASE}/${svc.file}</loc>\n    <lastmod>${lastmod(svc.file)}</lastmod>\n${svc.alt ? [`    <xhtml:link rel="alternate" hreflang="${svc.lang}" href="${BASE}/${svc.file}"/>`, ...Object.entries(svc.alt).map(([l, f]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE}/${f}"/>`)].join('\n') + '\n' : ''}  </url>`);
+const plainUrl = f => `  <url>\n    <loc>${BASE}/${f}</loc>\n    <lastmod>${lastmod(f)}</lastmod>\n  </url>`;
 const extraUrls = ['supervision-terapeutas.html', ...(ARTICLES.length ? ['articles.html'] : []), ...ARTICLES.map(a => a.file)].map(plainUrl);
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${langUrls.concat(svcUrls, extraUrls).join('\n')}\n</urlset>\n`);
 // llms.txt: plain-language summary for AI assistants and crawlers

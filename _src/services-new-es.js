@@ -128,7 +128,7 @@ module.exports = C => {
     {
       lang: 'es',
       file: 'psicologo-en-ingles-barcelona.html',
-      title: 'Psicólogo en inglés en Barcelona | Psicólogo nativo, Eixample y online',
+      title: 'Psicólogo en inglés en Barcelona | Nativo, Eixample y online',
       desc: 'Psicólogo nativo en inglés en Barcelona (Eixample) y online: terapia en inglés con un psicólogo general sanitario colegiado, hijo de padre inglés. También en castellano o catalán. 70 €.',
       crumb: 'Psicólogo en inglés',
       h1: 'Psicólogo en inglés en Barcelona',
@@ -183,7 +183,7 @@ module.exports = C => {
     {
       lang: 'es',
       file: 'psicologo-online-espana.html',
-      title: 'Psicólogo online en España | Terapia por videollamada | Marc Hampshire',
+      title: 'Psicólogo online en España | Terapia por videollamada',
       desc: 'Terapia psicológica online en toda España con un psicólogo general sanitario colegiado (COPC 30868): castellano, catalán o inglés. Sesiones por videollamada, 70 €.',
       crumb: 'Psicólogo online',
       h1: 'Psicólogo online en España',
