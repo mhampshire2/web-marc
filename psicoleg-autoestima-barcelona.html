@@ -196,6 +196,28 @@ footer{padding-block:40px 110px;font-size:.88rem;color:var(--muted);display:flex
 .svc-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;padding:0;list-style:none}
 .svc-links a{color:var(--ink);font-weight:600;text-underline-offset:3px}
 .reply{font-size:.88rem;color:var(--muted)}
+/* Photos and warm bands (home) */
+.hero-photo{position:relative;isolation:isolate}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 28px 28px}
+.hero-photo .arc{position:absolute;z-index:-1;top:-22px;left:-22px;width:calc(100% + 44px);aspect-ratio:1;overflow:visible}
+.hero-photo .arc circle{fill:none;stroke:var(--brass);stroke-width:1.2;stroke-linecap:round;stroke-dasharray:var(--len) var(--len);stroke-dashoffset:var(--gap);transform:rotate(-58deg);transform-origin:50% 50%}
+@media (prefers-reduced-motion:no-preference){.hero-photo .arc circle{animation:draw 2.2s cubic-bezier(.6,0,.2,1) both}}
+.side-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:28px;margin-top:32px}
+#ayuda,#empezar{background:var(--soft);border-top:0}
+#ayuda + section,#empezar + section{border-top:0}
+#ayuda .areas li{border-color:#DCCFB6}
+#ayuda .muted,#ayuda .areas p,#empezar .steps p{color:#5F5749}
+#empezar .steps li::before{color:var(--ink);border-color:var(--ink)}
+#opiniones{background:#3B2F22;color:#FAF6EE;border-top:0}
+#opiniones + section{border-top:0}
+#opiniones h2 + p span:first-child{color:#FAF6EE !important}
+#opiniones h2 + p span:last-child{color:#E3C58F !important}
+#opiniones .muted,#opiniones cite{color:#D9CCB6}
+#opiniones .rvlink{color:#F0DDB8}
+#opiniones .review-quotes{grid-template-columns:repeat(2,minmax(0,1fr))}
+#opiniones .review-quotes li{border:0;background:rgba(255,255,255,.07);border-radius:18px;padding:22px}
+@media (max-width:860px){.side-photo{max-width:420px;margin-top:24px}.hero .figure{max-width:340px;justify-self:center}.hero-photo .arc{top:-12px;left:-12px;width:calc(100% + 24px)}}
+@media (max-width:640px){#opiniones .review-quotes{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -360,7 +382,7 @@ const T = {
   ca:{
     nav1:"Com treballo",nav2:"Amb què t'ajudo",nav3:"Sessions",nav4:"Sobre mi",nav5:"Contacte",
     h1:"Psicòleg i psicoterapeuta Gestalt a Barcelona",
-    lead:"Sóc en Marc Hampshire, psicòleg general sanitari i psicoterapeuta Gestalt. Psicoteràpia individual en català, castellà o anglès, a l'Eixample o per videotrucada des de qualsevol lloc d'Espanya.",
+    lead:"Sóc en Marc Hampshire, psicòleg general sanitari i psicoterapeuta Gestalt. Psicoteràpia individual i de parella en català, castellà o anglès, a l'Eixample o per videotrucada des de qualsevol lloc d'Espanya.",
     cta1:"Escriu-me per WhatsApp",cta2:"Veure sessions i preus",
     f1:"Col·legiat COPC núm. 30868",f2:"Presencial a Barcelona · en línia a tot Espanya",f3:"CA · ES · EN",
     closure:"En Gestalt treballem amb el que és viu ara, a la teva vida i a la sessió.",
@@ -391,7 +413,7 @@ const T = {
     ab1:"Sóc psicòleg general sanitari (COPC núm. 30868). Em vaig graduar en Psicologia a la Universitat Autònoma de Barcelona, vaig fer el Màster en Psicologia General Sanitària i em vaig formar tres anys com a psicoterapeuta Gestalt a l'Institut Gestalt de Barcelona, on després vaig passar tres anys més com a observador en grups terapèutics. Vaig començar treballant amb infants i adolescents; avui em centro en adults, i tinc experiència amb trastorns de la conducta alimentària, dificultats de parella i autoestima.",
     ab2:"Vaig néixer a Barcelona, a Horta, un barri amb aires de poble. Sóc fill d'un pare d'Essex (Londres) i una mare de Barcelona, i sempre he viscut entre aquests dos móns, dels quals em sento part. Fora de la consulta, la música m'acompanya des de petit, practico arts marcials i m'encanta cuinar.",
     ab3:"Atenc en català, castellà i anglès, a la meva consulta del carrer Diputació i a la Clínica ART, o per videotrucada.",
-    c1:"Col·legiat núm. 30868",c2:"Màster en Psicologia General Sanitària",c3:"Català, castellà i anglès",c4b:"5 anys",c4:"d'experiència clínica",c5:"Institut Gestalt: 3 anys de formació i 3 d'observació en grups",ph1:"Sala de consulta",ph2:"A la consulta",
+    c1:"Col·legiat núm. 30868",c2:"Màster en Psicologia General Sanitària",c3:"Català, castellà i anglès",c4b:"5 anys",c4:"d'experiència clínica",c5:"Institut Gestalt: 3 anys de formació i 3 d'observació en grups",ph1:"Sala de consulta",ph2:"Sala d'espera",
     s6h:"Parlem",s6p:"Si no saps si la teràpia és per a tu, la trucada gratuïta serveix precisament per a això. També em pots escriure i et respondré tan aviat com pugui.",
     cta1b:"Escriure per WhatsApp",d1:"Telèfon i WhatsApp",copy:"Copiar",copy2:"Copiar",d2:"Consulta",d3:"També a la Clínica ART",d4:"En línia",d4v:"Per videotrucada, des de qualsevol lloc d'Espanya.",
     foot:"Col·legiat núm. 30868 · Col·legi Oficial de Psicologia de Catalunya",fab:"Trucada gratis",legal:'<a href="/aviso-legal.html" hreflang="es">Avís legal</a> · <a href="/privacidad.html" hreflang="es">Privacitat</a>',copied:"Copiat",
@@ -462,7 +484,7 @@ const T = {
   en:{
     nav1:"How I work",nav2:"What I help with",nav3:"Sessions",nav4:"About",nav5:"Contact",
     h1:"English-speaking psychologist and Gestalt psychotherapist in Barcelona",
-    lead:"I'm Marc Hampshire, a licensed psychologist, Gestalt psychotherapist and native English speaker. Individual psychotherapy in English, in the Eixample or online across Spain.",
+    lead:"I'm Marc Hampshire, a licensed psychologist, Gestalt psychotherapist and native English speaker. Individual and couples therapy in English, in the Eixample or online across Spain.",
     cta1:"Message me on WhatsApp",cta2:"See sessions and fees",
     f1:"COPC registration no. 30868",f2:"In person in Barcelona · online across Spain",f3:"EN · ES · CA",
     closure:"In Gestalt we work with what is alive right now, in your life and in the session.",
@@ -493,7 +515,7 @@ const T = {
     ab1:"I'm a licensed health psychologist (COPC no. 30868). I studied Psychology at the Autonomous University of Barcelona, completed the Master's in General Health Psychology and trained for three years as a Gestalt psychotherapist at the Institut Gestalt de Barcelona, where I then spent three more years observing therapy groups. I started out working with children and adolescents; today I focus on adults, and I have experience with eating disorders, relationship difficulties and self-esteem.",
     ab2:"I was born in Barcelona, in Horta, a neighbourhood that still feels like a village. My father is from Essex (London) and my mother from Barcelona, and I've always lived between those two worlds, both of which feel like home. Outside the consulting room, music has been with me since childhood, I practise martial arts and I love cooking.",
     ab3:"I work in English, Spanish and Catalan, at my practice on Carrer de la Diputació and at Clínica ART, or by video call.",
-    c1:"Registration no. 30868",c2:"Master's in General Health Psychology",c3:"Native English and Spanish",c4b:"5 years",c4:"of clinical experience",c5:"Institut Gestalt: 3 years' training and 3 observing groups",ph1:"Consulting room",ph2:"In session",
+    c1:"Registration no. 30868",c2:"Master's in General Health Psychology",c3:"Native English and Spanish",c4b:"5 years",c4:"of clinical experience",c5:"Institut Gestalt: 3 years' training and 3 observing groups",ph1:"Consulting room",ph2:"Waiting room",
     s6h:"Let's talk",s6p:"If you're not sure therapy is for you, that's exactly what the free call is for. You can also message me and I'll reply as soon as I can.",
     cta1b:"Message on WhatsApp",d1:"Phone and WhatsApp",copy:"Copy",copy2:"Copy",d2:"Practice",d3:"Also at Clínica ART",d4:"Online",d4v:"By video call, from anywhere in Spain.",
     foot:"COPC registration no. 30868 · Official College of Psychology of Catalonia",fab:"Free call",legal:'<a href="/aviso-legal.html" hreflang="es">Legal notice</a> · <a href="/privacidad.html" hreflang="es">Privacy</a>',copied:"Copied",

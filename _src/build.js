@@ -27,12 +27,12 @@ for (const e of i18nElements(src)) T.es[e.key] = e.inner;
 const META = {
   es: {
     title: 'Psicólogo y psicoterapeuta Gestalt en Barcelona | Marc Hampshire',
-    desc: 'Psicólogo general sanitario y psicoterapeuta Gestalt en el Eixample y online. Psicoterapia individual para ansiedad, autoestima, relaciones, duelo o burnout, en castellano, catalán o inglés.',
+    desc: 'Psicólogo general sanitario y psicoterapeuta Gestalt en el Eixample y online. Psicoterapia individual y de pareja para ansiedad, autoestima, relaciones, duelo o burnout, en castellano, catalán o inglés.',
     locale: 'es_ES', job: 'Psicólogo general sanitario y psicoterapeuta Gestalt'
   },
   ca: {
     title: 'Psicòleg i psicoterapeuta Gestalt a Barcelona | Marc Hampshire',
-    desc: "Psicòleg general sanitari i psicoterapeuta Gestalt a l'Eixample i en línia. Psicoteràpia individual per a ansietat, autoestima, relacions, dol o burnout, en català, castellà o anglès.",
+    desc: "Psicòleg general sanitari i psicoterapeuta Gestalt a l'Eixample i en línia. Psicoteràpia individual i de parella per a ansietat, autoestima, relacions, dol o burnout, en català, castellà o anglès.",
     locale: 'ca_ES', job: 'Psicòleg general sanitari i psicoterapeuta Gestalt'
   },
   en: {
@@ -157,8 +157,8 @@ fs.writeFileSync(path.join(OUT, 'index.html'), lowerEnglish(build('es')));
 fs.writeFileSync(path.join(OUT, 'ca.html'), lowerEnglish(build('ca')));
 // Translate the photo alt texts on the Catalan and English home pages
 const ALTS = {
-  en: [['Marc Hampshire, psicólogo, en su consulta del Eixample', 'Marc Hampshire, psychologist, in his practice in the Eixample'], ['Sala de consulta de psicoterapia en el Eixample, Barcelona', 'Therapy room in the Eixample, Barcelona']],
-  ca: [['Marc Hampshire, psicólogo, en su consulta del Eixample', "Marc Hampshire, psicòleg, a la seva consulta de l'Eixample"], ['Sala de consulta de psicoterapia en el Eixample, Barcelona', "Sala de consulta de psicoteràpia a l'Eixample, Barcelona"]]
+  en: [['Marc Hampshire, psicólogo y psicoterapeuta Gestalt en Barcelona', 'Marc Hampshire, psychologist and Gestalt psychotherapist in Barcelona'], ['Marc Hampshire sentado, escuchando', 'Marc Hampshire sitting, listening'], ['Sala de espera de la consulta en el Eixample, Barcelona', 'Waiting room at the practice in the Eixample, Barcelona'], ['Sala de consulta de psicoterapia en el Eixample, Barcelona', 'Therapy room in the Eixample, Barcelona']],
+  ca: [['Marc Hampshire, psicólogo y psicoterapeuta Gestalt en Barcelona', 'Marc Hampshire, psicòleg i psicoterapeuta Gestalt a Barcelona'], ['Marc Hampshire sentado, escuchando', 'Marc Hampshire assegut, escoltant'], ['Sala de espera de la consulta en el Eixample, Barcelona', "Sala d'espera de la consulta a l'Eixample, Barcelona"], ['Sala de consulta de psicoterapia en el Eixample, Barcelona', "Sala de consulta de psicoteràpia a l'Eixample, Barcelona"]]
 };
 const altFix = (h, lang) => ALTS[lang].reduce((x, [a, b]) => x.split(a).join(b), h);
 fs.writeFileSync(path.join(OUT, 'en.html'), altFix(build('en'), 'en'));
@@ -511,7 +511,7 @@ fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="U
 const llmsList = lang => SERVICES.filter(o => o.lang === lang).map(o => `- [${o.crumb}](${BASE}/${o.file}): ${o.desc}`).join('\n');
 fs.writeFileSync(path.join(OUT, 'llms.txt'), `# Marc Hampshire Viñamata, psychologist and Gestalt psychotherapist in Barcelona
 
-> Licensed health psychologist (Psicólogo General Sanitario, COPC 30868) and Gestalt psychotherapist. Individual psychotherapy in English, Spanish or Catalan, in person in the Eixample (Barcelona) and online across Spain. English is one of his native languages. He offers individual and couples therapy.
+> Licensed health psychologist (Psicólogo General Sanitario, COPC 30868) and Gestalt psychotherapist. Individual and couples therapy in English, Spanish or Catalan, in person in the Eixample (Barcelona) and online across Spain. English is one of his native languages. He offers individual and couples therapy.
 
 - Address: Carrer de la Diputació 153, 08011 Barcelona (also works at Clínica ART, Carrer de la Diputació 176)
 - Hours: Tuesday to Thursday 16:00-21:00, Friday 15:00-19:30
