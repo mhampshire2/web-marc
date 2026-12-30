@@ -169,7 +169,7 @@ module.exports = () => {
       faq: [
         ['Quina diferència hi ha entre estrès i burnout?', "L'estrès sol anar a pics, amb moments d'alleujament. Al burnout l'esgotament es torna crònic, apareixen la desconnexió i la sensació de no rendir, i descansar ja no n'hi ha prou. L'OMS el reconeix com un fenomen laboral, no com un diagnòstic mèdic."],
         ['Cal estar de baixa per començar?', 'No. Moltes persones comencen teràpia precisament per no arribar a la baixa.'],
-        ['Quins horaris tens?', 'De dimarts a dijous, de 16:00 a 21:00, i els divendres, de 15:00 a 19:30.'],
+        ['Quins horaris tens?', 'De dilluns a divendres: dilluns de 15:30 a 20:00; dimarts de 12:00 a 14:00 i de 16:00 a 20:00; dimecres de 12:00 a 14:00 i de 16:00 a 19:00; dijous de 16:00 a 20:00 (en línia), i divendres de 16:30 a 18:15.'],
         ["S'assabentarà la meva empresa?", 'No. La teràpia és confidencial i les factures s\'emeten al teu nom.'],
         FAQ_ONLINE,
         FAQ_WHERE,
@@ -244,7 +244,7 @@ module.exports = () => {
             '<strong>Adreça:</strong> carrer de la Diputació 153, 08011 Barcelona. <a href="https://www.google.com/maps/search/?api=1&amp;query=Marc+Hampshire+Psic%C3%B3logo&amp;query_place_id=ChIJhSbvF2-jpBIR5Y-FHlcnc84" target="_blank" rel="noopener">Veure a Google Maps</a>.',
             '<strong>Metro:</strong> Urgell (L1), a pocs minuts a peu.',
             '<strong>També a Clínica ART:</strong> carrer de la Diputació 176, 08011 Barcelona, també a l\'Eixample.',
-            '<strong>Horari:</strong> de dimarts a dijous, de 16:00 a 21:00, i els divendres, de 15:00 a 19:30.',
+            '<strong>Horari:</strong> de dilluns a divendres: dilluns de 15:30 a 20:00; dimarts de 12:00 a 14:00 i de 16:00 a 20:00; dimecres de 12:00 a 14:00 i de 16:00 a 19:00; dijous de 16:00 a 20:00 (en línia), i divendres de 16:30 a 18:15.',
             "Si no pots venir, les sessions també poden ser per videotrucada des de qualsevol lloc d'Espanya."
           ]
         }

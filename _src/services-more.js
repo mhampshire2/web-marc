@@ -119,7 +119,7 @@ module.exports = C => {
             '<strong>Address:</strong> Carrer de la Diputació 153, 08011 Barcelona. <a href="https://www.google.com/maps/search/?api=1&amp;query=Marc+Hampshire+Psic%C3%B3logo&amp;query_place_id=ChIJhSbvF2-jpBIR5Y-FHlcnc84" target="_blank" rel="noopener">See on Google Maps</a>.',
             '<strong>Metro:</strong> Urgell (L1), a few minutes on foot.',
             '<strong>Also at Clínica ART:</strong> Carrer de la Diputació 176, 08011 Barcelona, also in the Eixample.',
-            '<strong>Hours:</strong> Tuesday to Thursday, 16:00 to 21:00, and Fridays, 15:00 to 19:30.',
+            '<strong>Hours:</strong> Monday to Friday: Monday 15:30 to 20:00; Tuesday 12:00 to 14:00 and 16:00 to 20:00; Wednesday 12:00 to 14:00 and 16:00 to 19:00; Thursday 16:00 to 20:00 (online), and Friday 16:30 to 18:15.',
             "If you can't come in person, sessions can also be by video call from anywhere in Spain."
           ]
         }

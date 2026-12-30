@@ -165,14 +165,14 @@ const CORE = [
         p: [
           'We look at what is driving the overload: the demands of the job, how you respond to them, and patterns such as perfectionism or difficulty saying no.',
           'From Gestalt psychotherapy, we work on noticing your limits as they appear, recognising what you keep doing even though it costs you, and taking responsibility for your choices about work from a clearer place.',
-          'Sessions run on Tuesday to Thursday evenings and Friday afternoons, so they can fit around a working day.'
+          'Sessions run Monday to Friday, at midday or in the afternoon and early evening, so they can fit around a working day.'
         ]
       }
     ],
     price: PRICE_EN,
     faq: [
       ['Is burnout a diagnosis?', "Burnout is recognised by the World Health Organization as an occupational phenomenon, not a medical diagnosis. You don't need a diagnosis to start therapy."],
-      ['Do you offer evening sessions?', 'Yes. Tuesday to Thursday from 4 to 9 pm, and Friday from 3 to 7:30 pm.'],
+      ['Do you offer evening sessions?', 'Yes. Sessions run until 8 pm on Monday, Tuesday and Thursday, and until 7 pm on Wednesday. Fridays finish at 6:15 pm.'],
       ['Can I do sessions online from the office or home?', 'Yes, by video call from anywhere in Spain, as long as you have a private space.'],
       ['Will my employer find out?', 'No. Therapy is confidential, and invoices are issued to you.']
     ]
@@ -358,7 +358,7 @@ const CORE = [
           '<strong>Dirección:</strong> Carrer de la Diputació 153, 08011 Barcelona. <a href="https://www.google.com/maps/search/?api=1&amp;query=Marc+Hampshire+Psic%C3%B3logo&amp;query_place_id=ChIJhSbvF2-jpBIR5Y-FHlcnc84" target="_blank" rel="noopener">Ver en Google Maps</a>.',
           '<strong>Metro:</strong> Urgell (L1), a pocos minutos a pie.',
           '<strong>También en Clínica ART:</strong> Carrer de la Diputació 176, 08011 Barcelona, también en el Eixample.',
-          '<strong>Horario:</strong> de martes a jueves, de 16:00 a 21:00, y los viernes, de 15:00 a 19:30.',
+          '<strong>Horario:</strong> de lunes a viernes: lunes de 15:30 a 20:00; martes de 12:00 a 14:00 y de 16:00 a 20:00; miércoles de 12:00 a 14:00 y de 16:00 a 19:00; jueves de 16:00 a 20:00 (online), y viernes de 16:30 a 18:15.',
           'Si no puedes venir, las sesiones también pueden ser por videollamada desde cualquier lugar de España.'
         ]
       }
@@ -489,7 +489,7 @@ const CORE = [
     faq: [
       ['¿Qué diferencia hay entre estrés y burnout?', 'El estrés suele ir a picos, con momentos de alivio. En el burnout el agotamiento se vuelve crónico, aparecen la desconexión y la sensación de no rendir, y descansar ya no basta. La OMS lo reconoce como un fenómeno laboral, no como un diagnóstico médico.'],
       ['¿Tengo que estar de baja para empezar?', 'No. Muchas personas empiezan terapia precisamente para no llegar a la baja.'],
-      ['¿Qué horarios tienes?', 'De martes a jueves, de 16:00 a 21:00, y los viernes, de 15:00 a 19:30.'],
+      ['¿Qué horarios tienes?', 'De lunes a viernes: lunes de 15:30 a 20:00; martes de 12:00 a 14:00 y de 16:00 a 20:00; miércoles de 12:00 a 14:00 y de 16:00 a 19:00; jueves de 16:00 a 20:00 (online), y viernes de 16:30 a 18:15.'],
       ['¿Se enterará mi empresa?', 'No. La terapia es confidencial y las facturas se emiten a tu nombre.'],
       ['¿Se puede hacer online?', 'Sí, por videollamada desde cualquier lugar de España. Si prefieres hacerla en inglés, mira <a href="/burnout-therapy-in-english.html">Burnout therapy in English</a>.'],
       ['¿Dónde son las sesiones?', WHERE_ES],

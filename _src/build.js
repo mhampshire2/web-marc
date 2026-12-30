@@ -62,8 +62,11 @@ function jsonLd(lang) {
     geo: { '@type': 'GeoCoordinates', latitude: 41.3837933, longitude: 2.1580657 },
     hasMap: 'https://www.google.com/maps/search/?api=1&query=Marc+Hampshire+Psic%C3%B3logo&query_place_id=ChIJhSbvF2-jpBIR5Y-FHlcnc84',
     openingHoursSpecification: [
-      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday'], opens: '16:00', closes: '21:00' },
-      { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Friday', opens: '15:00', closes: '19:30' }
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Monday', opens: '15:30', closes: '20:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Tuesday', 'Wednesday'], opens: '12:00', closes: '14:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Tuesday', 'Thursday'], opens: '16:00', closes: '20:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Wednesday', opens: '16:00', closes: '19:00' },
+      { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Friday', opens: '16:30', closes: '18:15' }
     ],
     areaServed: [{ '@type': 'City', name: 'Barcelona' }, { '@type': 'Country', name: 'Spain' }],
     availableLanguage: ['es', 'ca', 'en'],
@@ -113,6 +116,7 @@ ${alt}
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 ${jsonLd(lang)}
 <script defer src="/_vercel/insights/script.js"></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var h=a.href||'',n=h.indexOf('wa.me')>-1?'whatsapp':h.indexOf('oP3mJpvH2ySd55uu7')>-1?'llamada_gratuita':h.indexOf('calendar.app.google')>-1?'reserva_sesion':(h.indexOf('tel:')===0||a.id==='copy-phone')?'telefono':h.indexOf('mailto:')===0?'email':h.indexOf('psychologytoday')>-1?'psychology_today':'';if(n)window.va('event',{name:n,data:{pagina:location.pathname,idioma:document.documentElement.lang}})},true);</script>
 `;
 }
 
@@ -296,6 +300,7 @@ ${alts}<meta property="og:type" content="website">
 <script type="application/ld+json">${JSON.stringify(faqLd)}</script>
 <script type="application/ld+json">${JSON.stringify(crumbLd)}</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var h=a.href||'',n=h.indexOf('wa.me')>-1?'whatsapp':h.indexOf('oP3mJpvH2ySd55uu7')>-1?'llamada_gratuita':h.indexOf('calendar.app.google')>-1?'reserva_sesion':(h.indexOf('tel:')===0||a.id==='copy-phone')?'telefono':h.indexOf('mailto:')===0?'email':h.indexOf('psychologytoday')>-1?'psychology_today':'';if(n)window.va('event',{name:n,data:{pagina:location.pathname,idioma:document.documentElement.lang}})},true);</script>
 ${style}
 `;
   return headHtml + before + main + after;
@@ -339,6 +344,7 @@ function legalPage(pg, shell) {
 <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script defer src="/_vercel/insights/script.js"></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var h=a.href||'',n=h.indexOf('wa.me')>-1?'whatsapp':h.indexOf('oP3mJpvH2ySd55uu7')>-1?'llamada_gratuita':h.indexOf('calendar.app.google')>-1?'reserva_sesion':(h.indexOf('tel:')===0||a.id==='copy-phone')?'telefono':h.indexOf('mailto:')===0?'email':h.indexOf('psychologytoday')>-1?'psychology_today':'';if(n)window.va('event',{name:n,data:{pagina:location.pathname,idioma:document.documentElement.lang}})},true);</script>
 ${style}
 <style>.legal h2{margin-top:40px;font-size:1.5rem}.legal p,.legal ul{margin-top:14px;max-width:44em}.legal li{margin-top:6px}.legal a{color:var(--ink)}</style>
 `;
@@ -393,6 +399,7 @@ function pageHead(lang, t, o) {
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 ${o.ld.map(x => `<script type="application/ld+json">${JSON.stringify(x)}</script>`).join('\n')}
 <script defer src="/_vercel/insights/script.js"></script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a,button');if(!a)return;var h=a.href||'',n=h.indexOf('wa.me')>-1?'whatsapp':h.indexOf('oP3mJpvH2ySd55uu7')>-1?'llamada_gratuita':h.indexOf('calendar.app.google')>-1?'reserva_sesion':(h.indexOf('tel:')===0||a.id==='copy-phone')?'telefono':h.indexOf('mailto:')===0?'email':h.indexOf('psychologytoday')>-1?'psychology_today':'';if(n)window.va('event',{name:n,data:{pagina:location.pathname,idioma:document.documentElement.lang}})},true);</script>
 `;
 }
 function renderSections(sections) {
@@ -522,7 +529,7 @@ fs.writeFileSync(path.join(OUT, 'llms.txt'), `# Marc Hampshire Viñamata, psycho
 > Licensed health psychologist (Psicólogo General Sanitario, COPC 30868) and Gestalt psychotherapist. Individual and couples therapy in English, Spanish or Catalan, in person in the Eixample (Barcelona) and online across Spain. English is one of his native languages. He offers individual and couples therapy.
 
 - Address: Carrer de la Diputació 153, 08011 Barcelona (also works at Clínica ART, Carrer de la Diputació 176)
-- Hours: Tuesday to Thursday 16:00-21:00, Friday 15:00-19:30
+- Hours: Monday 15:30-20:00; Tuesday 12:00-14:00 and 16:00-20:00; Wednesday 12:00-14:00 and 16:00-19:00; Thursday 16:00-20:00 (online); Friday 16:30-18:15
 - Price: 70 EUR per individual session (45-50 minutes); 90 EUR per couples session. Invoice for every session.
 - Free 15-minute introductory call: https://calendar.app.google/oP3mJpvH2ySd55uu7
 - Phone and WhatsApp: +34 624 08 03 67
