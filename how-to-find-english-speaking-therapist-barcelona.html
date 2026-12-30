@@ -194,11 +194,7 @@ footer{padding-block:40px 110px;font-size:.88rem;color:var(--muted);display:flex
 .svc-links a{color:var(--ink);font-weight:600;text-underline-offset:3px}
 .reply{font-size:.88rem;color:var(--muted)}
 /* Photos and warm bands (home) */
-.hero-photo{position:relative;isolation:isolate}
 .hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 28px 28px}
-.hero-photo .arc{position:absolute;z-index:-1;top:-22px;left:-22px;width:calc(100% + 44px);aspect-ratio:1;overflow:visible}
-.hero-photo .arc circle{fill:none;stroke:var(--brass);stroke-width:1.2;stroke-linecap:round;stroke-dasharray:var(--len) var(--len);stroke-dashoffset:var(--gap);transform:rotate(-58deg);transform-origin:50% 50%}
-@media (prefers-reduced-motion:no-preference){.hero-photo .arc circle{animation:draw 2.2s cubic-bezier(.6,0,.2,1) both}}
 .side-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:28px;margin-top:32px}
 #ayuda,#empezar{background:var(--soft);border-top:0}
 #ayuda + section,#empezar + section{border-top:0}
@@ -213,7 +209,7 @@ footer{padding-block:40px 110px;font-size:.88rem;color:var(--muted);display:flex
 #opiniones .rvlink{color:#F0DDB8}
 #opiniones .review-quotes{grid-template-columns:repeat(2,minmax(0,1fr))}
 #opiniones .review-quotes li{border:0;background:rgba(255,255,255,.07);border-radius:18px;padding:22px}
-@media (max-width:860px){.side-photo{max-width:420px;margin-top:24px}.hero .figure{max-width:340px;justify-self:center}.hero-photo .arc{top:-12px;left:-12px;width:calc(100% + 24px)}}
+@media (max-width:860px){.side-photo{max-width:420px;margin-top:24px}.hero .figure{max-width:340px;justify-self:center}}
 @media (max-width:640px){#opiniones .review-quotes{grid-template-columns:1fr}}
 </style>
 <style>.article-body{max-width:44em}.article h1{font-size:clamp(2.2rem,5vw,3.6rem);margin-top:14px}.article .lead{font-size:1.2rem;color:var(--muted);margin-top:22px}.article h2{font-size:clamp(1.5rem,3vw,2rem);margin-top:48px}.article-body p{margin-top:16px}.article-body a{color:var(--ink)}.article .areas{margin-top:20px}.article .byline{margin-top:22px;font-size:.9rem;color:var(--muted)}.cta-box{margin-top:56px;padding:clamp(22px,4vw,34px);border:1px solid var(--line);border-radius:20px;background:var(--surface)}.cta-box h2{margin-top:0;font-size:1.6rem}.cta-box .cta-row{margin-top:20px}.article-list{margin-top:36px}.article-list h3 a{text-decoration:none}.article-list h3 a:hover{color:var(--ink)}</style>
