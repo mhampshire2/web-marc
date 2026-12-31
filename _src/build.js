@@ -248,9 +248,8 @@ function servicePage(svc, shell) {
       <ul class="facts">${t.facts.map(f => `<li>${f}</li>`).join('')}</ul>
     </div>
     <div class="figure">
-      <div class="ring">
-        <svg class="arc" viewBox="0 0 200 200" aria-hidden="true" style="--len:610;--gap:56"><circle cx="100" cy="100" r="97"/></svg>
-        <div class="portrait"><img src="/marc-sonrisa.webp" alt="Marc Hampshire Viñamata" width="440" height="440" loading="eager"></div>
+      <div class="hero-photo">
+        <img src="/marc-retrato.webp" alt="Marc Hampshire Viñamata" width="640" height="800" fetchpriority="high">
       </div>
     </div>
   </div>

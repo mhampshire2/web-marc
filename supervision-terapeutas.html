@@ -197,6 +197,8 @@ footer{padding-block:40px 110px;font-size:.88rem;color:var(--muted);display:flex
 .svc-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;padding:0;list-style:none}
 .svc-links a{color:var(--ink);font-weight:600;text-underline-offset:3px}
 .reply{font-size:.88rem;color:var(--muted)}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 28px 28px}
+@media (max-width:860px){.hero .figure{max-width:340px;justify-self:center}}
 </style>
 </head>
 <body>
@@ -243,9 +245,8 @@ footer{padding-block:40px 110px;font-size:.88rem;color:var(--muted);display:flex
       <ul class="facts"><li>Una sesión al mes</li><li>Online</li><li>Grupos de 6-8 personas</li><li>30 € por sesión</li></ul>
     </div>
     <div class="figure">
-      <div class="ring">
-        <svg class="arc" viewBox="0 0 200 200" aria-hidden="true" style="--len:610;--gap:56"><circle cx="100" cy="100" r="97"/></svg>
-        <div class="portrait"><img src="/marc-sentado.webp" alt="Marc Hampshire Viñamata" width="440" height="440" loading="eager"></div>
+      <div class="hero-photo">
+        <img src="/marc-sentado.webp" alt="Marc Hampshire Viñamata" width="640" height="640" fetchpriority="high">
       </div>
     </div>
   </div>
