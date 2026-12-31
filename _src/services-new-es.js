@@ -6,7 +6,7 @@ module.exports = C => {
     {
       lang: 'es',
       file: 'terapia-gestalt-barcelona.html',
-      title: 'Terapia Gestalt en Barcelona (Eixample) | Psicoterapeuta Gestalt',
+      title: 'Terapia Gestalt en Barcelona | Psicólogo y terapeuta Gestalt (Eixample)',
       desc: 'Terapia Gestalt individual en el Eixample, Barcelona, y online, con un psicólogo colegiado formado en el Institut Gestalt. Presente, darse cuenta y responsabilidad. 70 €.',
       crumb: 'Terapia Gestalt en Barcelona',
       h1: 'Terapia Gestalt en Barcelona',

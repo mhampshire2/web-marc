@@ -501,7 +501,7 @@ const CORE = [
 // --- Extra pages (new English, Spanish and Catalan pages) and cross-language links
 const CONSTS = { PRICE_EN, PRICE_ES, PROCESS_EN, PROCESS_ES, WHERE_EN, WHERE_ES, CRISIS_EN, CRISIS_ES };
 const EXTRA = [
-  'terapia-gestalt-barcelona.html', 'gestalt-therapy-barcelona.html',
+  'terapia-gestalt-barcelona.html', 'gestalt-therapy-barcelona.html', 'psychotherapist-barcelona.html',
   'psicologo-depresion-barcelona.html', 'psicologo-online-espana.html', 'psicologo-en-ingles-barcelona.html'
 ];
 const CA_KEEP = ['psicoleg-ansietat-barcelona.html', 'psicoleg-dol-barcelona.html', 'psicoleg-autoestima-barcelona.html', 'psicoleg-estres-burnout-barcelona.html',

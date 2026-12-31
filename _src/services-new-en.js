@@ -6,7 +6,7 @@ module.exports = C => {
     {
       lang: 'en',
       file: 'gestalt-therapy-barcelona.html',
-      title: 'Gestalt Therapy in Barcelona & Spain | Psychotherapy in English',
+      title: 'Gestalt Therapy in Barcelona | English-Speaking Gestalt Therapist',
       desc: 'Gestalt therapy in Barcelona (Eixample) and online, in English, Spanish or Catalan, with a licensed psychologist trained at the Institut Gestalt. Free 15-minute call.',
       crumb: 'Gestalt therapy in Barcelona',
       h1: 'Gestalt therapy in Barcelona',
@@ -40,6 +40,54 @@ module.exports = C => {
         ['Is Gestalt only for serious problems?', "No. People come for anxiety, low mood, relationships, grief or burnout, and also simply to understand themselves better."],
         ['What training do you have?', "I trained for three years as a Gestalt psychotherapist at the Institut Gestalt de Barcelona and spent three more years observing therapy groups there. I'm a licensed health psychologist (Psicólogo General Sanitario), registered with the Official College of Psychologists of Catalonia, no. 30868."],
         ['Can we work in English?', 'Yes. English is one of my native languages, and I also work in Spanish and Catalan.'],
+        ['Where are sessions held?', WHERE_EN],
+        FAQ_COST
+      ]
+    },
+    {
+      lang: 'en',
+      file: 'psychotherapist-barcelona.html',
+      title: 'Psychotherapist in Barcelona | English-Speaking, Gestalt & Relational',
+      desc: 'English-speaking psychotherapist in Barcelona (Eixample) and online. Gestalt and relational psychotherapy with a licensed psychologist, for individuals and couples. Free 15-minute call.',
+      crumb: 'Psychotherapist in Barcelona',
+      h1: 'Psychotherapist in Barcelona',
+      lead: "I'm a licensed psychologist and Gestalt psychotherapist in the Eixample. I work in English, Spanish or Catalan with people who want to understand what is happening to them, not only make a symptom go away.",
+      sections: [
+        {
+          h: 'Psychologist or psychotherapist?',
+          p: [
+            "In Spain “psychotherapist” is not a protected title, so anyone can call themselves one. What is regulated is who can treat mental health problems: a health psychologist (Psicólogo General Sanitario), a clinical psychologist or a psychiatrist. I'm a Psicólogo General Sanitario, registered with the Official College of Psychologists of Catalonia (no. 30868).",
+            'After that I trained for three years as a Gestalt psychotherapist at the Institut Gestalt de Barcelona, and spent three more years there observing therapy groups. So when I say psychotherapist I mean both things: the licence and the training. <a href="/gestalt-therapy-barcelona.html">More about Gestalt therapy</a>.'
+          ]
+        },
+        {
+          h: 'What psychotherapy with me is like',
+          p: [
+            "I don't give homework or work from a list of techniques. We talk about what you bring, and I pay attention to what happens while we talk: in your body, in how you tell it and between you and me.",
+            "The aim isn't to get rid of what you feel. It is to be able to stay with it long enough to understand what it is telling you, and to choose from there instead of repeating the same thing.",
+            "I work from Gestalt and relational psychoanalysis. If you're looking for advice or a quick fix, I'm probably not the right therapist. And if what you need is a short, structured treatment for one specific problem, I'll tell you and can point you to someone suitable."
+          ]
+        },
+        {
+          h: 'What people come with',
+          list: [
+            ['Relationships', 'With a partner, family or friends: losing yourself in them, repeating the same story or finding it hard to be close. I see individuals and couples.'],
+            ['Anxiety and low mood', "A restlessness that won't switch off, or the feeling that nothing moves you any more."],
+            ['Loss and change', 'A death, a break-up, a move, a job that ended. Things that are hard to take in alone.'],
+            ['Living abroad', 'Being far from your people and your language, and not quite knowing where home is. <a href="/therapy-for-expats.html">Therapy for expats</a>.'],
+            ['No clear reason', "Sometimes there isn't one. Something is off and you want to look at it. That is enough to start."]
+          ]
+        },
+        PROCESS_EN
+      ],
+      price: PRICE_EN,
+      faq: [
+        ['Is a psychotherapist the same as a psychologist in Spain?', 'Not exactly. Psychologist is a university degree and a regulated profession. Psychotherapist is not a protected title in Spain, so it is worth checking that the person is also a licensed health or clinical psychologist, or a psychiatrist. I am a licensed health psychologist with psychotherapy training in Gestalt.'],
+        ['How long does psychotherapy take?', "It depends on what you bring. It is usually medium to long-term work: months, not weeks. The first three sessions are for exploring, and in the fourth we set goals and a plan."],
+        ['Can we work in English?', 'Yes. English is one of my native languages, and I also work in Spanish and Catalan.'],
+        ['Do you work with couples?', 'Yes. Couples sessions cost €90.'],
+        ['Do you prescribe medication?', "No. In Spain psychologists don't prescribe; psychiatrists do. If I think medication could help, I'll suggest you see one, and we can carry on with therapy alongside it."],
+        ['Can I claim sessions from my insurance?', 'I give an invoice for every session, which you can submit if your policy reimburses. Whether it gets paid back is up to your insurer, so check before you start.'],
         ['Where are sessions held?', WHERE_EN],
         FAQ_COST
       ]
